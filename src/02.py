@@ -10,11 +10,9 @@ def reset_pos(pos):
     for i in range(6):
         if pos % (base + i) == 0:
             return i
-    print("SHouldnt happen", pos)
     assert False
 
 
-# would be cooler with graph or w/o repetition of chars
 def solve_pt_one(puzzle):
     path = "roygbvroygbv"
     pos = 0
@@ -49,9 +47,7 @@ def solve_pt_two(puzzle):
 
 if __name__ == "__main__":
     fname = "02.txt"
-    # fname = "example.txt"
     puzzle = read_puzzle(fname)
     sol_one = solve_pt_one(puzzle)
-    print(sol_one)
     sol_two = solve_pt_two(puzzle)
     print(sol_one, sol_two)
