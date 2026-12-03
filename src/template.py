@@ -12,9 +12,8 @@ def solve_pt_two(puzzle):
 
 
 def is_valid(row, col, matrix):
-    valid_vertical = row >= 0 and row < len(matrix)
-    valid_horizontal = col >= 0 and col < len(matrix[row])
-    return valid_vertical and valid_horizontal
+    return row >= 0 and row < len(matrix) and col >= 0 and col < len(matrix[row])
+
 
 
 if __name__ == "__main__":
