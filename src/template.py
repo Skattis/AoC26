@@ -15,12 +15,11 @@ def is_valid(row, col, matrix):
     return row >= 0 and row < len(matrix) and col >= 0 and col < len(matrix[row])
 
 
-
 if __name__ == "__main__":
-    fname = "input.txt"
+    fname = "xx.txt"
     fname = "example.txt"
     puzzle = read_puzzle(fname)
     sol_one = solve_pt_one(puzzle)
     print(sol_one)
-    sol_two = solve_pt_two(puzzle)
-    print(sol_one, sol_two)
+    # sol_two = solve_pt_two(puzzle)
+    # print(sol_one, sol_two)
