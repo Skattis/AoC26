@@ -35,11 +35,13 @@ def find_min_instructions(barcode):
 def solve_pt_one(puzzle):
     total_instructions = 0
     colors = "roygbv"
+
     for barcode in puzzle:
         if "?" in barcode:
             # hier den letzen buchstaben finden
             # alle buchstaben rausschreiben
-            # alle vorhandenen buchstaben durchprobieren (aber nur bis zum letzen vorhandenen)
+            # alle vorhandenen buchstaben durchprobieren
+            # (aber nur bis zum letzen vorhandenen)
             # barcode kleiner machen, ab letzen buchstaben abschneiden
             i = len(barcode) - 1
             closing_question_marks = 0
@@ -81,11 +83,15 @@ def solve_pt_one(puzzle):
 
 def pattern_matches(pattern, barcode):
     for i in range(len(barcode)):
-        if not (
-            barcode[i] == pattern[i % len(pattern)]
-            or pattern[i % len(pattern)] == "?"
-            or barcode[i] == "?"
-        ):
+        if barcode[i] == "?":
+            continue
+        if pattern[i % len(pattern)] == "?":
+            pattern = (
+                pattern[: i % len(pattern)]
+                + barcode[i]
+                + pattern[i % len(pattern) + 1 :]
+            )
+        if barcode[i] != pattern[i % len(pattern)]:
             return False
     return True
 

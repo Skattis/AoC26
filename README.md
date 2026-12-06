@@ -13,3 +13,7 @@ And from the two upper corners you automatically get the two lower corners, but 
 
 ## Day 4
 Okay the first part was terrible brute force code (with small optimizations), it hurt a little bit but its good enough. That didn't work for the second part though. I wanted to try something there, check it and it just produced the correct answer. I think there could be inputs that break it though. My idea there just was, build the pattern from ground up starting with the first character from the barcode (and find potential pattern#s through this). Then you check, could that pattern satisfy the barcode (`?` in pattern/barcode is a placeholder and always never breaks the check on the given position). I though because the `?` in the pattern has to be *one* color this would not produce the correct result but it did. Well you could probably adjust the `pattern_matches` function a bit to make it correct for every input.
+Update: I augmented part two for it to be correct for every barcode now.
+
+## Day 5
+Part one was just solved with brute force, as there are not too many possible combinations (len(buttons)**3). Part two was pretty cool tbh. I had to think for a second, but once you realize you can just do a very basic bfs to traverse all possible numbers it was quickly solved as well. I like trains, wait no I mean graphs.

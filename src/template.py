@@ -1,6 +1,6 @@
 def read_puzzle(fname):
     with open(fname, mode="r", encoding="UTF-8") as f:
-        return
+        return f.read()
 
 
 def solve_pt_one(puzzle):
