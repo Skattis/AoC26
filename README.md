@@ -1,5 +1,7 @@
 # AoC26
 
+My AoC learnings/solutions documented. Kind of like a diary for myself.
+
 ## Day 1
 A pretty easy first day, as it should be. Counting elements through a dictionary and getting the most and least common elements. There is even a `Counter` class which does just that.
 
