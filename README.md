@@ -17,3 +17,6 @@ Update: I augmented part two for it to be correct for every barcode now.
 
 ## Day 5
 Part one was just solved with brute force, as there are not too many possible combinations (len(buttons)**3). Part two was pretty cool tbh. I had to think for a second, but once you realize you can just do a very basic bfs to traverse all possible numbers it was quickly solved as well. I like trains, wait no I mean graphs.
+
+## Day 6
+Part one was iterating through the dictionary and removing the nodes which have less then four connections succesively until only one node is left. For part two I tried doing a bfs or something from the start positions, it did not work. Then I tried visualizing the whole grid, orient it based on the given positions of the ids 1, 2, 3. It took ages, the main problems was the orientation of the layers (I build the grid outward to inward). Because I drew the first step to the right basically randomly (50/50). The order for every inner layer is important (and determined by the outer ones) though. It did on the example I created, but that was just a (ordered!) grid from id 1 to 25. It took ages to realize it sadly. Another problem was iterating and removing something from the same object. And on top of that my code is so terrible (350 LOC), I wont share it for now, and maybe update it later, probably not though.
